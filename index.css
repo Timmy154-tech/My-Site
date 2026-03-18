@@ -1,0 +1,139 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: hsl(0, 0%, 98%);
+    color: hsl(229, 6%, 66%);
+}
+
+.div1{
+    padding: 50px 0px;
+    width: 450px;
+    height: 200px;
+    margin: auto;
+    text-align: center;
+}
+
+#artificial{
+    margin-top: 20px;
+}
+
+#powered{
+    color: hsl(234, 12%, 34%);
+}
+
+.main{
+    margin: auto;
+    width: 940px;
+    height: 450px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    /* background-color: blue; */
+    position: relative;
+}
+
+.main_div{
+    width: 300px;
+    height: 200px;
+    background-color: white;
+    position: absolute;
+    border-radius: 10px;
+    box-shadow: 10px 10px 5px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+#Supervisor{
+    top: 100px;
+    border-top: 5px solid hsl(180, 62%, 55%);
+}
+
+#Supervisor:hover{
+    background-color: hsl(180, 62%, 55%);
+}
+
+#team{
+    left: 320px;
+    border-top: 5px solid hsl(0, 78%, 62%);
+}
+
+#team:hover{
+    background-color: rgb(210, 19, 19);
+}
+
+#Calculator{
+    left: 640px;
+    top: 100px;
+    border-top: 5px solid hsl(212, 86%, 64%);
+}
+
+#Calculator:hover{
+    background-color: hsl(225, 81%, 54%);
+}
+
+#karma{
+    left: 320px;
+    top: 240px;
+    border-top: 5px solid hsl(34, 97%, 64%);
+}
+
+#karma:hover{
+    background-color: hsl(35, 97%, 64%);
+}
+
+.main_div h2{
+    margin-bottom: 10px;
+}
+
+.main_div img{
+    width: 20%;
+    height: 20%;
+    float: right;
+    margin-top: 30px;
+}
+
+footer{
+    width: 800px;
+    height: 20px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+@media (max-width: 430px){
+    .div1{
+    padding: 20px 0px;
+    width: 250px;
+    height: 200px;
+    margin: auto;
+    text-align: center;
+    /* background-color: red; */
+    }
+
+    h2{
+        font-size: 15px;
+    }
+    #artificial{
+        font-size: 15px;
+    }
+
+    .main{
+        margin: auto;
+        width: 450px;
+        padding-top: 20px;
+        padding-bottom: 20px;
+    }
+
+    .main_div{
+        width: 250px;
+        height: 200px;
+        position: static;
+        margin-bottom: 20px;
+    }
+    footer{
+        width: 250px;
+    }
+
+}
+
